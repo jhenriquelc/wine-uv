@@ -1,0 +1,6 @@
+#!/bin/env bash
+
+WINEPREFIX="${HOME}/.pywine"
+WINECMD="env UV_PROJECT_ENVIRONMENT=.wvenv WINEPREFIX=${WINEPREFIX} WINEARCH=win64 WINEDEBUG=-all wine"
+
+$WINECMD uv "$@"
